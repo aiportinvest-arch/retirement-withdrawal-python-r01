@@ -1,0 +1,28 @@
+기준일 2026-09-23, 정렬 규칙 issuer_name_asc
+
+[1] 칸별 검사
+  칸        | 개수 | 번호 | 순서 | 총보수 범위(%)
+  US_EQ    |  7   | True | True | 0.0047~0.0700
+  KR_EQ    |  4   | True | True | 0.0170~0.1500
+  KR_BOND  |  3   | True | True | 0.0150~0.0500
+  CASH     |  0   | True | True | -
+  예금 대체    |  5   | True | True | 0.0400~0.0700
+
+[2] 전체 19개: 운용사 6곳
+  KR_BOND  approx               3
+  KR_EQ    approx               4
+  US_EQ    different_structure  2
+  US_EQ    exact                5
+  예금 대체    different_structure  5
+
+[3] 비어 있는 값(null)의 개수
+  distribution         10/19
+  listed_checked_krx   10/19
+  계좌 irp             0/19
+  계좌 dc              19/19
+  계좌 pension_savings 19/19
+  계좌 isa             19/19
+
+[4] 위험자산 분류
+  risk: 11
+  safe: 8

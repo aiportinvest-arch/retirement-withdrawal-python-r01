@@ -1,0 +1,20 @@
+[1] 지표마다 더 나쁜 쪽을 모은 판정 표본
+  X: p_min 0.6000, mean_shortfall 0.4100, p_depleted_surv 0.3900, bequest_p50 1.5000
+  Y: p_min 0.6208, mean_shortfall 0.4300, p_depleted_surv 0.3300, bequest_p50 4.0000
+  Z: p_min 0.5800, mean_shortfall 0.3900, p_depleted_surv 0.4100, bequest_p50 8.0000
+
+[2] 첫 표본만 볼 때와 판정 표본
+  첫 표본: 순서 X > Y > Z
+     X 대 Y: X (2단계에서 갈림)
+     X 대 Z: X (1단계에서 갈림)
+     Y 대 Z: Y (1단계에서 갈림)
+  판정: 순서 Y > X > Z
+     X 대 Y: Y (1단계에서 갈림)
+     X 대 Z: X (1단계에서 갈림)
+     Y 대 Z: Y (1단계에서 갈림)
+
+[3] 동률 폭을 바꾸면 (첫 표본)
+  폭 0.000: Y > X > Z / X-Y 는 Y (1단계)
+  폭 0.001: X > Y > Z / X-Y 는 X (2단계)
+  폭 0.010: X > Y > Z / X-Y 는 X (2단계)
+  폭 0.050: Y > Z > X / X-Y 는 Y (4단계)
