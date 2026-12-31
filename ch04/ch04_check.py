@@ -50,6 +50,7 @@ def edge(start, weights):
 print("표본 첫 달", usd.index[0].strftime("%Y-%m"), " 끝 달", usd.index[-1].strftime("%Y-%m"), " 온전한 해", min(table), "~", max(table))
 starts = [y for y in table if y + 29 <= max(table)]
 print("30년 구간", len(starts), "개:", starts[0], "~", starts[-1])
+print("겹치지 않는 30년 구간", (len(starts) + 29) // 30, "개")
 for rung in ("M2", "M3", "M5"):
     w = np.array(E.LADDER[rung])
     mine = {y: edge(y, w) for y in starts}
